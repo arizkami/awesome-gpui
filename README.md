@@ -22,13 +22,13 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 | Image | Project | Description | Stars | Status |
 | --- | --- | --- | ---: | :---: |
 | <img src="https://raw.githubusercontent.com/penso/arbor/main/assets/screenshot.png" alt="" height="64"> | [Arbor](https://github.com/penso/arbor) | Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs. | 842 | 📦 |
-|  | [based](https://github.com/pavi2410/based) | A native database client built for teams and AI agents — connections and queries live in your repo, git-friendly and version-controlled. | 93 | 🟢 |
+|  | [based](https://github.com/pavi2410/based) | A native database client built for teams and AI agents — connections and queries live in your repo, git-friendly and version-controlled. | 94 | 🟢 |
 | <img src="https://raw.githubusercontent.com/packetThrower/Baudrun/main/build/appicon.png" alt="" height="64"> | [Baudrun](https://github.com/packetThrower/Baudrun) | A cross-platform serial terminal for network engineers, with saved profiles, multi-window, auto-reconnect, and XMODEM/YMODEM file transfer. | 51 | 🟢 |
 | <img src="https://raw.githubusercontent.com/duxweb/codux/main/docs/images/icon.png" alt="" height="64"> | [Codux](https://github.com/duxweb/codux) | A native AI coding terminal built with Rust and GPUI, spanning desktop, mobile, and headless hosts. | 464 | 📦 |
-| <img src="https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/dbflux.png" alt="" height="64"> | [DBFlux](https://github.com/0xErwin1/dbflux) | A keyboard-first, multi-engine database client for SQLite, PostgreSQL, MySQL, MongoDB, Redis, and DynamoDB with integrated MCP governance for AI agents. | 680 | 🟢 |
-| <img src="https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/icon_square.webp" alt="" height="64"> | [Fulgur](https://github.com/fulgur-app/Fulgur) | A lightning-fast, multiplatform, fully themed text & code editor with secured file sync between devices. | 84 | 🟢 |
+| <img src="https://raw.githubusercontent.com/0xErwin1/dbflux/main/resources/dbflux.png" alt="" height="64"> | [DBFlux](https://github.com/0xErwin1/dbflux) | A keyboard-first, multi-engine database client for SQLite, PostgreSQL, MySQL, MongoDB, Redis, and DynamoDB with integrated MCP governance for AI agents. | 684 | 🟢 |
+| <img src="https://raw.githubusercontent.com/fulgur-app/Fulgur/main/assets/icon_square.webp" alt="" height="64"> | [Fulgur](https://github.com/fulgur-app/Fulgur) | A lightning-fast, multiplatform, fully themed text & code editor with secured file sync between devices. | 83 | 🟢 |
 | <img src="https://raw.githubusercontent.com/Auto-Explore/GitComet/main/assets/gitcomet_logo.svg" alt="" height="64"> | [GitComet](https://github.com/Auto-Explore/GitComet) | GitComet is fastest open source user interface for GIT workflows. | 1.4k 🔥 | 🟢 |
-| <img src="https://github.com/polachok/helix-gpui/assets/94035/0d5dbed5-77d9-4da0-88e0-6a0632cb6070" alt="" height="64"> | [helix-gpui](https://github.com/polachok/helix-gpui) | Helix gpui frontend. | 542 | ⚪ |
+| <img src="https://github.com/polachok/helix-gpui/assets/94035/0d5dbed5-77d9-4da0-88e0-6a0632cb6070" alt="" height="64"> | [helix-gpui](https://github.com/polachok/helix-gpui) | Helix gpui frontend. | 543 | ⚪ |
 |  | [Herdr GUI](https://github.com/undivisible/herdr-gui) | A GUI surface for [herdr.dev](https://herdr.dev) + more. Built with [Crepuscularity](https://crepuscularity.tsc.hk) + GPUI. | 24 | 🟡 |
 | <img src="https://github.com/user-attachments/assets/7d7284e1-3f2f-4bae-ae6b-bb51eea9e06b" alt="" height="64"> | [hunk](https://github.com/smolcars/hunk) | A cross platform and super fast diff viewer and Codex orchestrator. | 76 | 📦 |
 | <img src="https://raw.githubusercontent.com/ellie/lgtm/main/screenies/lgtm.jpeg" alt="" height="64"> | [lgtm](https://github.com/ellie/lgtm) | A fast, native code review app built with Rust and GPUI. | 108 | ⚪ |
@@ -36,7 +36,7 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 |  | [mobie-studio](https://github.com/bayazidsustami/mobie-studio) | AI-powered desktop application for automated mobile testing, built with Rust and GPUI. | 11 | ⚪ |
 | <img src="https://raw.githubusercontent.com/feigeCode/onetcli/dev/logo.svg" alt="" height="64"> | [onetcli](https://github.com/feigeCode/onetcli) | A GPU-accelerated, cross-platform desktop client for PostgreSQL, MySQL, SQLite, SQL Server, Oracle, ClickHouse, DuckDB, Redis, MongoDB, SSH, SFTP, serial, terminals, and AI in one place. | 511 | 🟢 |
 | <img src="https://raw.githubusercontent.com/duanebester/pgui/main/assets/screenshots/pgui-dual.png" alt="" height="64"> | [pgui](https://github.com/duanebester/pgui) | A GUI to query & manage postgres databases. | 198 | 🟢 |
-| <img src="https://raw.githubusercontent.com/847850277/postman-gpui/main/image.png" alt="" height="64"> | [postman-gpui](https://github.com/847850277/postman-gpui) | A simple graphical user interface application for making HTTP requests, inspired by Postman. | 116 | 🟢 |
+| <img src="https://raw.githubusercontent.com/847850277/postman-gpui/main/image.png" alt="" height="64"> | [postman-gpui](https://github.com/847850277/postman-gpui) | A simple graphical user interface application for making HTTP requests, inspired by Postman. | 117 | 🟢 |
 | <img src="https://rabbitty.app/assets/logo.png" alt="" height="64"> | [Rabbitty](https://rabbitty.app) | A keyboard-driven terminal that runs the AI CLIs you already use, tracking each agent across git worktrees and telling you which one needs you. | N/A | N/A |
 | <img src="https://raw.githubusercontent.com/bajrangCoder/setu/main/assets/demo.png" alt="" height="64"> | [setu](https://github.com/bajrangCoder/setu) | A minimal, native API testing application built with GPUI. | 65 | ⚪ |
 | <img src="https://raw.githubusercontent.com/lassejlv/termy/main/assets/termy-landing.png" alt="" height="64"> | [termy](https://github.com/lassejlv/termy) | A Lightweight & GPU-rendered terminal emulator, written in Rust. | 497 | 🟢 |
@@ -65,12 +65,12 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 
 | Image | Project | Description | Stars | Status |
 | --- | --- | --- | ---: | :---: |
-| <img src="https://raw.githubusercontent.com/futureboard/Futureboard/main/packages/assets/banner.png" alt="" height="64"> | [Futureboard Studio](https://github.com/futureboard/Futureboard) | An open-source digital audio workstation with Native GPUI, React WebUI, Rust DSP, and native plugin hosting. | 172 | 🟢 |
-| <img src="https://raw.githubusercontent.com/hummingbird-player/hummingbird/master/docs/screenshot.png" alt="" height="64"> | [hummingbird](https://github.com/hummingbird-player/hummingbird) | Modern music player written in Rust using gpui with a focus on design and performance. | 728 | 🟢 |
-| <img src="https://raw.githubusercontent.com/monocurl/monocurl/main/.github/assets/monocurl-editor.webp" alt="" height="64"> | [Monocurl](https://github.com/monocurl/monocurl) | An environment for programmatically animating images, videos, and slideshows in the Monocurl language. | 337 | 🟢 |
+| <img src="https://raw.githubusercontent.com/futureboard/Futureboard/main/packages/assets/banner.png" alt="" height="64"> | [Futureboard Studio](https://github.com/futureboard/Futureboard) | An open-source digital audio workstation with Native GPUI, React WebUI, Rust DSP, and native plugin hosting. | 173 | 🟡 |
+| <img src="https://raw.githubusercontent.com/hummingbird-player/hummingbird/master/docs/screenshot.png" alt="" height="64"> | [hummingbird](https://github.com/hummingbird-player/hummingbird) | Modern music player written in Rust using gpui with a focus on design and performance. | 731 | 🟢 |
+| <img src="https://raw.githubusercontent.com/monocurl/monocurl/main/.github/assets/monocurl-editor.webp" alt="" height="64"> | [Monocurl](https://github.com/monocurl/monocurl) | An environment for programmatically animating images, videos, and slideshows in the Monocurl language. | 338 | 🟢 |
 | <img src="https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/icon.png" alt="" height="64"> | [Pawse](https://github.com/popovpsk/pawse) | A cross-platform music player with bit-perfect/exclusive output and a customizable UI. | 136 | 🟢 |
 | <img src="https://raw.githubusercontent.com/ssut/sukusho/main/docs/screenshot.webp" alt="" height="64"> | [sukusho](https://github.com/ssut/sukusho) | A powerful screenshot manager for Windows. | 14 | ⚪ |
-| <img src="https://raw.githubusercontent.com/vleerapp/vleer/main/assets/images/icon.png" alt="" height="64"> | [vleer](https://github.com/vleerapp/vleer) | Music, but without the subscription. Built on top of the OpenMusic API for a new streaming standard. | 235 | 🟢 |
+| <img src="https://raw.githubusercontent.com/vleerapp/vleer/main/assets/images/icon.png" alt="" height="64"> | [vleer](https://github.com/vleerapp/vleer) | Music, but without the subscription. Built on top of the OpenMusic API for a new streaming standard. | 236 | 🟢 |
 
 ### System Utilities
 
@@ -79,8 +79,8 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 | <img src="https://raw.githubusercontent.com/emamoah/bandmeter/main/doc/images/bandmeter-gui.png" alt="" height="64"> | [bandmeter](https://github.com/emamoah/bandmeter) | Per-program network usage monitor for Linux. | 21 | ⚪ |
 |  | [clp](https://github.com/lostf1sh/clp) | A minimal, GPU-accelerated Wayland clipboard manager with image support and pinned entries. | 12 | ⚪ |
 | <img src="https://raw.githubusercontent.com/tahayvr/omarchist/main/assets/logo/omarchist.png" alt="" height="64"> | [omarchist](https://github.com/tahayvr/omarchist) | A full Rust rewrite of the Omarchy control center. | 812 | 🟢 |
-| <img src="https://assets.openlogi.org/brand/openlogi-icon.png" alt="" height="64"> | [OpenLogi](https://github.com/AprilNEA/OpenLogi) | A native, local-first alternative to Logitech Options+ — remap buttons, DPI, and SmartShift over HID++ with no account or telemetry. | 27.7k 🔥 | 🟢 |
-| <img src="https://raw.githubusercontent.com/librekeys/picoforge/main/static/appIcons/in.suyogtandel.picoforge.svg" alt="" height="64"> | [picoforge](https://github.com/librekeys/picoforge) | A commissioning tool for pico-fido firmware based hardware keys. | 481 | 🟢 |
+| <img src="https://assets.openlogi.org/brand/openlogi-icon.png" alt="" height="64"> | [OpenLogi](https://github.com/AprilNEA/OpenLogi) | A native, local-first alternative to Logitech Options+ — remap buttons, DPI, and SmartShift over HID++ with no account or telemetry. | 27.8k 🔥 | 🟢 |
+| <img src="https://raw.githubusercontent.com/librekeys/picoforge/main/static/appIcons/in.suyogtandel.picoforge.svg" alt="" height="64"> | [picoforge](https://github.com/librekeys/picoforge) | A commissioning tool for pico-fido firmware based hardware keys. | 483 | 🟢 |
 | <img src="https://raw.githubusercontent.com/StudentWeis/ropy/main/assets/logo.png" alt="" height="64"> | [ropy](https://github.com/StudentWeis/ropy) | A cross-platform native clipboard manager in pure Rust. | 262 | 🟢 |
 | <img src="https://raw.githubusercontent.com/ssut/WSL2-HyperV-Firewall-Manager/main/assets/icon.png" alt="" height="64"> | [WSL2-HyperV-Firewall-Manager](https://github.com/ssut/WSL2-HyperV-Firewall-Manager) | A WSL2 Hyper-V Firewall Management GUI for mirrored WSL2 networking built with Rust and GPUI. | 42 | ⚪ |
 
@@ -96,7 +96,7 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 
 | Image | Project | Description | Stars | Status |
 | --- | --- | --- | ---: | :---: |
-| <img src="https://raw.githubusercontent.com/Augani/adabraka-ui/main/docs/assets/images/music-player.png" alt="" height="64"> | [adabraka-ui](https://github.com/Augani/adabraka-ui) | UI components for building beautiful desktop applications. | 506 | ⚪ |
+| <img src="https://raw.githubusercontent.com/Augani/adabraka-ui/main/docs/assets/images/music-player.png" alt="" height="64"> | [adabraka-ui](https://github.com/Augani/adabraka-ui) | UI components for building beautiful desktop applications. | 507 | ⚪ |
 | <img src="https://raw.githubusercontent.com/DevPlus31/declarative-gpui/main/examples/screenshots/card.png" alt="" height="64"> | [declarative-gpui](https://github.com/DevPlus31/declarative-gpui) | A declarative ui! macro with Tailwind-style tokens, real Rust control flow, and zero runtime overhead. | 17 | ⚪ |
 | <img src="https://github.com/user-attachments/assets/99063140-6b80-4a3d-913e-2b14f424cfb7" alt="" height="64"> | [ferrum-flow](https://github.com/tu6ge/ferrum-flow) | A high-performance, extensible node-based editor framework. | 103 | ⚪ |
 | <img src="https://github.com/user-attachments/assets/e1ecb9c3-2dd3-431e-bd97-5a819c30e551" alt="" height="64"> | [gpui-component](https://github.com/longbridge/gpui-component) | UI components for building fantastic desktop applications using gpui. | 24k 🔥 | 🟢 |
@@ -113,7 +113,7 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 |  | [gpui-tea](https://github.com/inkwadra/gpui-tea) | Runtime primitives for building Elm-style GPUI applications. | 13 | 🟡 |
 | <img src="https://raw.githubusercontent.com/cijiugechu/gpui-video-player/main/assets/screenshot.png" alt="" height="64"> | [gpui-video-player](https://github.com/cijiugechu/gpui-video-player) | Video player for gpui. | 108 | 🟢 |
 |  | [gpui-whiteboard](https://github.com/packetThrower/zorite/tree/main/crates/gpui-whiteboard) | An infinite, pan-and-zoom whiteboard canvas with shapes, arrows, freehand ink, text, and images, plus a built-in toolbar, templates, and undo/redo. | 119 | 🟡 |
-|  | [guise](https://github.com/wess/guise) | A Mantine-inspired component library with theming, sizing tokens, and a large set of ready-made components. | 144 | 🟢 |
+|  | [guise](https://github.com/wess/guise) | A Mantine-inspired component library with theming, sizing tokens, and a large set of ready-made components. | 145 | 🟢 |
 | <img src="https://github.com/user-attachments/assets/58104fbd-35e7-40a1-be8d-ad18945acacb" alt="" height="64"> | [plotters-gpui](https://github.com/JakkuSakura/plotters-gpui) | gpui backend for plotters. | 56 | ⚪ |
 |  | [ratex-gpui](https://github.com/packetThrower/zorite/tree/main/crates/ratex-gpui) | A LaTeX math renderer and a structural, MathQuill-style formula editor for GPUI, built on the RaTeX engine. | 119 | 🟡 |
 
@@ -131,4 +131,4 @@ A hybrid immediate and retained mode, GPU accelerated, UI framework for Rust, de
 | Image | Project | Description | Stars | Status |
 | --- | --- | --- | ---: | :---: |
 |  | [Duane Bester - Rust Streams](https://www.youtube.com/playlist?list=PLzIkykhdNahwxfVbxgZR69TQSsJc-6Rqq) | YouTube streams covering gpui app development. | N/A | N/A |
-|  | [gpui-book](https://github.com/MatinAniss/gpui-book) | A book teaching you the concepts you need to create your own gpui application. | 300 | ⚪ |
+|  | [gpui-book](https://github.com/MatinAniss/gpui-book) | A book teaching you the concepts you need to create your own gpui application. | 301 | ⚪ |
